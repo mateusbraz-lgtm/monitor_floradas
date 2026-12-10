@@ -1,12 +1,12 @@
 {
   "apk_version": "1.3.2",
-  "apk_url": "",
-  "apk_notes": "Teste de ligação remota concluído com sucesso!",
+  "apk_url": "https://github.com/mateusbraz-lgtm/monitor_floradas/releases/download/v1.3.2/Monitor_Floradas_Pro_v1.3.2.apk",
+  "apk_notes": "Adicionado tutorial inicial com opção pular, botão lateral (?) com manual de uso e créditos da equipe.",
   "model_version": "1.0.0",
   "model_url": "",
   "model_title": "Cerrado / Tocantins v1",
   "model_classes": ["florada_nativa"],
-  "campaign_id": "teste-01",
-  "campaign_title": "Servidor OTA Ativo",
-  "campaign_body": "O telemóvel já está a receber avisos do GitHub."
+  "campaign_id": "",
+  "campaign_title": "",
+  "campaign_body": ""
 }
