@@ -1,12 +1,12 @@
 {
-  "apk_version": "1.3.1",
+  "apk_version": "1.3.2",
   "apk_url": "",
-  "apk_notes": "Interface limpa e otimizações de desempenho.",
+  "apk_notes": "Teste de ligação remota concluído com sucesso!",
   "model_version": "1.0.0",
   "model_url": "",
   "model_title": "Cerrado / Tocantins v1",
   "model_classes": ["florada_nativa"],
-  "campaign_id": "",
-  "campaign_title": "",
-  "campaign_body": ""
+  "campaign_id": "teste-01",
+  "campaign_title": "Servidor OTA Ativo",
+  "campaign_body": "O telemóvel já está a receber avisos do GitHub."
 }
